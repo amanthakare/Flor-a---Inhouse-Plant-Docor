@@ -10,7 +10,7 @@ Plant library (24 plants, search / filter / sort / favourites) · plant profiles
 npm install
 npm run dev        # http://localhost:5173
 npm run build      # outputs dist/
-npm run typecheck
+npm run typecheck  # not yet run on the React components (React types were unavailable)
 npm test           # logic tests
 node tests/e2e.mjs # browser tests; needs Playwright and a running dev server
 ```
@@ -29,6 +29,6 @@ The original brief asked for Vite, Framer Motion, React Router and React Hook Fo
 - Care and pet-safety notes are general guidance.
 
 ## Deploy (Vercel)
-`vercel.json` sets the build command (type check, tests, build), the `dist` output and SPA rewrites. Import the repository in Vercel; no environment variables are needed.
+`vercel.json` sets the build command (tests, build), the `dist` output and SPA rewrites. Import the repository in Vercel; no environment variables are needed.
 
 © VERDANT. Designed and Maintained by Aman Thakare.
